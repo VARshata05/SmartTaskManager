@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<tasks>
+    <task status="pending" type="general">
+        <title>mini proj</title>
+        <description/>
+        <priority>HIGH</priority>
+    </task>
+    <task status="pending" type="general">
+        <title>dsa</title>
+        <description/>
+        <priority>MEDIUM</priority>
+    </task>
+    <task status="pending" type="general">
+        <title>csnd</title>
+        <description/>
+        <priority>MEDIUM</priority>
+    </task>
+    <task status="completed" type="general">
+        <title>java proj</title>
+        <description/>
+        <priority>HIGH</priority>
+    </task>
+</tasks>

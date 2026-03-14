@@ -1,0 +1,232 @@
+Mar 14, 2026 2:37:55 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 2:37:56 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 2:37:56 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 2:37:56 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: No saved tasks file found. Starting fresh.
+Mar 14, 2026 2:37:56 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 0 tasks from file.
+Mar 14, 2026 2:39:13 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cns [MEDIUM]
+Mar 14, 2026 2:39:13 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Task added: "cns" [MEDIUM]
+Mar 14, 2026 2:39:17 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Please select a task to delete.
+Mar 14, 2026 2:39:17 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Please select a task to delete.
+Mar 14, 2026 2:39:17 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Please select a task to delete.
+Mar 14, 2026 2:39:21 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Tasks saved to tasks.xml
+Mar 14, 2026 2:39:21 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Tasks saved to tasks.xml
+Mar 14, 2026 2:39:24 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Tasks saved to tasks.xml
+Mar 14, 2026 3:09:25 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:09:26 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:09:26 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:09:26 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:09:26 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cns [MEDIUM]
+Mar 14, 2026 3:09:26 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:10:38 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:10:38 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "cc"  [HIGH]
+Mar 14, 2026 3:11:32 PM com.taskmanager.service.TaskManager completeTask
+INFO: Task completed: cns
+Mar 14, 2026 3:11:32 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Completed: "cns"
+Mar 14, 2026 3:11:35 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Tasks saved to tasks.xml
+Mar 14, 2026 3:11:35 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Saved to tasks.xml
+Mar 14, 2026 3:11:37 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:11:37 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:11:37 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:11:37 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:11:37 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded from tasks.xml
+Mar 14, 2026 3:11:49 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:11:49 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:11:49 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:11:49 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:11:49 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded from tasks.xml
+Mar 14, 2026 3:16:10 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:16:10 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:16:10 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:16:10 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:16:10 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:16:10 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:16:17 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:16:17 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:16:17 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:16:17 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:16:17 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded from tasks.xml
+Mar 14, 2026 3:16:32 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: dsa [HIGH]
+Mar 14, 2026 3:16:32 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "dsa"  [HIGH]
+Mar 14, 2026 3:16:38 PM com.taskmanager.service.TaskManager completeTask
+INFO: Task completed: dsa
+Mar 14, 2026 3:16:38 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Completed: "dsa" — check the Completed Tasks tab
+Mar 14, 2026 3:17:27 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: ada [MEDIUM]
+Mar 14, 2026 3:17:27 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "ada"  [MEDIUM]
+Mar 14, 2026 3:17:33 PM com.taskmanager.service.TaskManager completeTask
+INFO: Task completed: ada
+Mar 14, 2026 3:17:33 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Completed: "ada" — check the Completed Tasks tab
+Mar 14, 2026 3:29:54 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:29:54 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:29:55 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:29:55 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:29:55 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:29:55 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:29:59 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:29:59 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:29:59 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:29:59 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:29:59 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded from tasks.xml
+Mar 14, 2026 3:30:15 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: mini proj [HIGH]
+Mar 14, 2026 3:30:15 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "mini proj"  [HIGH]
+Mar 14, 2026 3:30:27 PM com.taskmanager.service.TaskManager completeTask
+INFO: Task completed: mini proj
+Mar 14, 2026 3:30:27 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Completed: "mini proj" — check the Completed Tasks tab
+Mar 14, 2026 3:30:31 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Tasks saved to tasks.xml
+Mar 14, 2026 3:30:36 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:30:36 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:30:36 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:30:36 PM com.taskmanager.service.XmlStorageService loadTasks
+INFO: Loaded 1 tasks from tasks.xml
+Mar 14, 2026 3:30:36 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: cc [HIGH]
+Mar 14, 2026 3:30:37 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 1 tasks.
+Mar 14, 2026 3:30:40 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Tasks saved to tasks.xml
+Mar 14, 2026 3:38:23 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:38:23 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:38:23 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:38:23 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 0 pending tasks.
+Mar 14, 2026 3:38:23 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 0 completed tasks.
+Mar 14, 2026 3:38:23 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 0 pending, 0 completed tasks.
+Mar 14, 2026 3:38:34 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: csnd [MEDIUM]
+Mar 14, 2026 3:38:34 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "csnd"  [MEDIUM]
+Mar 14, 2026 3:38:39 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: dsa [MEDIUM]
+Mar 14, 2026 3:38:39 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "dsa"  [MEDIUM]
+Mar 14, 2026 3:38:50 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: mini proj [HIGH]
+Mar 14, 2026 3:38:50 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "mini proj"  [HIGH]
+Mar 14, 2026 3:39:00 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: java proj [HIGH]
+Mar 14, 2026 3:39:00 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Added: "java proj"  [HIGH]
+Mar 14, 2026 3:39:04 PM com.taskmanager.service.TaskManager completeTask
+INFO: Task completed: java proj
+Mar 14, 2026 3:39:04 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Completed: "java proj" — check the Completed Tasks tab
+Mar 14, 2026 3:39:07 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Saved 3 pending, 1 completed tasks.
+Mar 14, 2026 3:39:13 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:39:13 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 3 pending tasks.
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: mini proj [HIGH]
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: dsa [MEDIUM]
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: csnd [MEDIUM]
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 1 completed tasks.
+Mar 14, 2026 3:39:14 PM com.taskmanager.service.TaskManager addCompletedTask
+INFO: Loaded completed task: java proj
+Mar 14, 2026 3:39:14 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 3 pending, 1 completed tasks.
+Mar 14, 2026 3:39:19 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Saved 3 pending, 1 completed tasks.
+Mar 14, 2026 3:49:19 PM com.taskmanager.Main main
+INFO: Smart Task Manager starting...
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager <init>
+INFO: TaskManager initialized.
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager clearAll
+INFO: All tasks cleared.
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 3 pending tasks.
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: mini proj [HIGH]
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: dsa [MEDIUM]
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager addTask
+INFO: Task added: csnd [MEDIUM]
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.XmlStorageService loadByStatus
+INFO: Loaded 1 completed tasks.
+Mar 14, 2026 3:49:19 PM com.taskmanager.service.TaskManager addCompletedTask
+INFO: Loaded completed task: java proj
+Mar 14, 2026 3:49:19 PM com.taskmanager.ui.MainFrame setStatus
+INFO: Status: Loaded 3 pending, 1 completed tasks.
+Mar 14, 2026 3:50:15 PM com.taskmanager.service.XmlStorageService saveTasks
+INFO: Saved 3 pending, 1 completed tasks.
